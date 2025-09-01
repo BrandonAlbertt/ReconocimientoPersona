@@ -1,0 +1,34 @@
+# ------------------------
+# Entorno virtual
+# ------------------------
+.venv/
+
+# ------------------------
+# Archivos temporales de Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ------------------------
+# Configuraciones de editores / OS
+# ------------------------
+.vscode/
+.idea/
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# ------------------------
+# Archivos de logs
+# ------------------------
+*.log
+
+# ------------------------
+# Carpetas de build/dist
+# ------------------------
+build/
+dist/
+*.egg-info/
+
